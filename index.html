@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMID PHONE | Premium Store</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #08080d;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            border-bottom: 1px solid #252530;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #a78bfa;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #a78bfa;
+        }
+
+        .hero {
+            min-height: 480px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 70px 10%;
+            gap: 40px;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 6vw, 65px);
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #a78bfa;
+        }
+
+        .hero p {
+            color: #aaa;
+            line-height: 1.8;
+            max-width: 450px;
+        }
+
+        .hero img {
+            width: 280px;
+            max-width: 100%;
+            border-radius: 25px;
+            filter: drop-shadow(0 0 35px #7950cc55);
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 28px;
+            background: #8b5cf6;
+            color: white;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #6d28d9;
+            transform: translateY(-3px);
+        }
+
+        .products {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .products h2 {
+            font-size: 35px;
+            margin-bottom: 40px;
+        }
+
+        .product-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #15151f;
+            padding: 25px;
+            border: 1px solid #292938;
+            border-radius: 18px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #8b5cf6;
+        }
+
+        .card img {
+            width: 150px;
+            height: 170px;
+            object-fit: contain;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+        }
+
+        .price {
+            color: #a78bfa;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .features {
+            padding: 60px 8%;
+            text-align: center;
+            background: #11111a;
+        }
+
+        .features h2 {
+            margin-bottom: 30px;
+        }
+
+        .feature-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .feature {
+            background: #1b1b29;
+            padding: 25px;
+            border-radius: 15px;
+            min-width: 200px;
+        }
+
+        footer {
+            padding: 30px;
+            text-align: center;
+            color: #888;
+        }
+
+        @media(max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+                font-size: 13px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">UMID PHONE.</div>
+
+        <nav>
+            <a href="#home">Bosh sahifa</a>
+            <a href="#products">Telefonlar</a>
+            <a href="#contact">Aloqa</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div>
+            <h1>Texnologiya <span>kelajagi.</span></h1>
+
+            <p>
+                UMID PHONE — zamonaviy smartfonlar olamiga xush kelibsiz.
+                O'zingiz uchun eng yaxshi telefonni tanlang.
+            </p>
+
+            <a href="#products" class="btn">Xarid qilish</a>
+        </div>
+
+        <img
+            src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=600"
+            alt="Smartfon"
+        >
+    </section>
+
+    <section class="products" id="products">
+        <h2>Bizning telefonlar</h2>
+
+        <div class="product-list">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=400" alt="iPhone">
+                <h3>iPhone 16 Pro</h3>
+                <p>Premium dizayn va kuchli kamera.</p>
+                <div class="price">$999</div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=400" alt="Samsung">
+                <h3>Samsung Galaxy</h3>
+                <p>Yuqori sifat va ajoyib ekran.</p>
+                <div class="price">$899</div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400" alt="Xiaomi">
+                <h3>Xiaomi 15</h3>
+                <p>Tezkor ishlash va zamonaviy texnologiya.</p>
+                <div class="price">$699</div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="features">
+        <h2>Nega UMID PHONE?</h2>
+
+        <div class="feature-list">
+            <div class="feature">🚀 Tezkor xizmat</div>
+            <div class="feature">🛡️ Sifat kafolati</div>
+            <div class="feature">📦 Yetkazib berish</div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h3>UMID PHONE.</h3>
+        <p>Texnologiya sizga yaqin.</p>
+        <p>© 2026 UMID PHONE. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+</body>
+</html>
